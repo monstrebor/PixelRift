@@ -1,0 +1,8 @@
+res://world.tscn
+res://world/dirt_tileset.tres
+res://world/cliff_tileset.tres
+res://player/player.tscn
+res://ui/hearts_ui.tscn
+res://player/player.gd
+res://enemies/demon_enemy.gd
+res://enemies/orc_enemy.gd
